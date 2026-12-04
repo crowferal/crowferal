@@ -11,6 +11,21 @@
  
 
 <p align ="center"> Hi guys be my friend I don't bite
+<p align ="center"> larpies
+  
+   [uzi](https://github.com/Scr1bblez)
+<div align="center"> ⠀
+ 
+   [coal](https://github.com/grimsiobhan)
+<div align="center"> ⠀
+ 
+   [sapphicsolver](https://github.com/sapphicsolver)
+<div align="center"> ⠀
+ 
+   [lizzy](https://github.com/Meowowxatu)
+<div align="center"> ⠀
+ 
+<div align="center"> ⠀others don't have github
 
 <img width="736" height="414" alt="Untitled397_20261203185720" src="https://github.com/user-attachments/assets/6cddf209-8a7a-4a2d-9cfd-6539dec31a34" />
 
